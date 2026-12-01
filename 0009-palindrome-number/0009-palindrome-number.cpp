@@ -14,7 +14,7 @@ public:
 
             }
              if(reversednum == j) return true;
-                else return false ;
+                else  return false ;
         }
     }
 };
