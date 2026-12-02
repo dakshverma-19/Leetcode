@@ -8,7 +8,7 @@ public:
             int pop = x % 10;
             x /= 10;
       
-            rev = rev * 10 + pop;
+            rev =  rev * 10 + pop;
             
          
             if (rev > INT_MAX || rev < INT_MIN) {
