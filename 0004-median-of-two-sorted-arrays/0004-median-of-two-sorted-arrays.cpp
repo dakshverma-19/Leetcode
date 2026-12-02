@@ -13,7 +13,7 @@ public:
         double answer=m/2.0;
         return answer;
        }else{
-         h =nums1.size()/2;
+         h = nums1.size()/2;
         
        }
         return nums1[h];
