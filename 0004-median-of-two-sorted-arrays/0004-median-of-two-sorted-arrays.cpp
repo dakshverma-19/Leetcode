@@ -7,7 +7,7 @@ public:
         nums1.push_back(nums2[i]);
        } 
        sort(nums1.begin(),nums1.end());
-       if(nums1.size()%2==0){
+       if(nums1.size()% 2==0){
         int p=nums1.size()/2;
         int m=nums1[p]+nums1[p-1];
         double answer=m/2.0;
