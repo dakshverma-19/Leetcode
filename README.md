@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/dakshverma-19/Leetcode/tree/master/3895-count-digit-appearances) |
 | [3917-count-indices-with-opposite-parity](https://github.com/dakshverma-19/Leetcode/tree/master/3917-count-indices-with-opposite-parity) |
 | [3925-concatenate-array-with-reverse](https://github.com/dakshverma-19/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dakshverma-19/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3978-unique-middle-element](https://github.com/dakshverma-19/Leetcode/tree/master/3978-unique-middle-element) |
 | [4020-elevator-requests-i](https://github.com/dakshverma-19/Leetcode/tree/master/4020-elevator-requests-i) |
 ## Simulation
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/dakshverma-19/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/dakshverma-19/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dakshverma-19/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
